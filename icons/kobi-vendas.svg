@@ -1,12 +1,36 @@
 <!-- A marca do Kobi Vendas, irmã das do Kobi Go: o mesmo K no azul da marca kobi-kubo. A perna de baixo, que na náutica é a
-     máscara de mergulho, aqui é uma pastinha: a pasta do parceiro. Parada, porque é ícone e nada mais. -->
+     máscara de mergulho, aqui é o aperto de mão do parceiro (até 8/12/2026 era uma pastinha, que dizia "vendas" e não "parceiro";
+     a pessoa sozinha é a do RH). Os dois punhos, a mão de baixo com o polegar por cima e os quatro dedos da outra fechando por
+     baixo: os vãos são uma máscara, para o desenho ficar inteiro numa cor só. Parada, porque é ícone e nada mais. Os PNG saem
+     daqui (`bun run icones:vendas`). -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656.5 656.5" role="img">
   <title>Kobi Vendas</title>
   <g fill="#007cdc" transform="translate(0 59.25)">
     <path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z" />
     <path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z" />
-    <g transform="translate(236 208) scale(16.5)">
-      <path d="M9 3a1 1 0 0 1 .608 .206l.1 .087l2.706 2.707h6.586a3 3 0 0 1 2.995 2.824l.005 .176v8a3 3 0 0 1 -2.824 2.995l-.176 .005h-14a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-11a3 3 0 0 1 2.824 -2.995l.176 -.005h4z" />
+    <g transform="translate(266 250) scale(15.6)">
+      <mask id="vaos" maskUnits="userSpaceOnUse" x="-2" y="-2" width="28" height="28">
+        <rect x="-2" y="-2" width="28" height="28" fill="#fff" />
+        <g fill="none" stroke="#000" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3.9,7.4 V17.6" />
+          <path d="M20.1,6.6 V16.4" />
+          <path d="M16.4,7.6 C14,8.4 11.6,9.6 9.2,10.4 C7.6,10.9 7.4,12.4 8.6,12.9 C10,13.4 11.6,12.6 12.8,11.8" />
+          <path d="M11.3,14.3 L12.3,18.6" />
+          <path d="M13.5,13.6 L14.5,18" />
+          <path d="M15.7,12.8 L16.6,17" />
+        </g>
+      </mask>
+      <g mask="url(#vaos)">
+        <rect x="0" y="7.6" width="3.8" height="10" rx="0.7" />
+        <rect x="20.2" y="6.4" width="3.8" height="10" rx="0.7" />
+        <path d="M4,8.6 C6.6,7.8 9,6.6 11.6,6.3 L15.4,6 C17.2,5.9 18.8,6.3 20,6.8 V15.6 C19,16 18.2,16.6 17.4,17 L10.4,18.2 C8.2,18.4 6,17.6 4,16.6 Z" />
+        <g fill="none" stroke="#007cdc" stroke-width="2.1" stroke-linecap="round">
+          <path d="M10.2,14 L11,18.2" />
+          <path d="M12.4,13.4 L13.3,17.8" />
+          <path d="M14.6,12.6 L15.5,17.2" />
+          <path d="M16.8,12 L17.6,16.2" />
+        </g>
+      </g>
     </g>
   </g>
 </svg>

@@ -1,0 +1,159 @@
+<!doctype html>
+<!--
+  O folder do Kobi Gota: uma folha A4, frente e verso, na casca do folder do Corretor. O folder.pdf
+  sai deste arquivo (Chrome, imprimir em A4 sem margens, com os gráficos de fundo); o Kobi Vendas o
+  imprime sozinho, sem o quadro do parceiro. Antes de imprimir à mão, troque os campos "PARCEIRO" do verso.
+  Diário, e não conselho médico: nenhuma frase daqui sugere dose ou promete resultado.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Kobi Gota — folder</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #e9eeeb; }
+  body { font: 10.5pt/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; color: #1f2a25; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .folha { width: 210mm; height: 297mm; margin: 10mm auto; background: #fff; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+  @media print { html, body { background: #fff; } .folha { margin: 0; break-after: page; } }
+  h1, h2, h3 { margin: 0; line-height: 1.15; }
+  p { margin: 0; }
+
+  .capa { background: linear-gradient(160deg, #1f4535, #2f6450 60%, #3d7a5f); color: #fff; padding: 18mm 16mm 14mm; }
+  .marca { display: flex; align-items: center; gap: 4mm; font-size: 15pt; font-weight: 700; }
+  .marca svg { width: 13mm; height: 13mm; background: #fff; border-radius: 3mm; padding: 1.5mm; }
+  .capa h1 { font-size: 27pt; letter-spacing: -0.02em; margin: 12mm 0 5mm; max-width: 150mm; }
+  .capa p { font-size: 12.5pt; color: #dcebe3; max-width: 160mm; }
+
+  .corpo { padding: 10mm 16mm; flex: 1; display: flex; flex-direction: column; gap: 7mm; }
+  .dores { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 8mm; }
+  .dor { border-left: 1.2mm solid #b07614; padding-left: 4mm; }
+  .dor strong { display: block; font-size: 11pt; }
+  .dor span { color: #4a5a52; }
+
+  h2 { font-size: 15pt; color: #1f4535; margin-bottom: 3mm; }
+  .lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 2.2mm; }
+  .lista li { padding-left: 6mm; position: relative; color: #4a5a52; }
+  .lista li strong { color: #1f2a25; }
+  .lista li::before { content: ""; position: absolute; left: 0; top: 1.3mm; width: 3.2mm; height: 3.2mm; border-radius: 50%; background: #3d7a5f; }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+
+  .faixa { background: #f2f6f3; border-radius: 4mm; padding: 6mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; text-align: center; }
+  .faixa strong { display: block; font-size: 17pt; color: #3d7a5f; }
+  .faixa span { color: #4a5a52; font-size: 9.5pt; }
+
+  .modulos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .modulo { border: 0.3mm solid #d7e2dc; border-radius: 3mm; padding: 4mm; }
+  .modulo h3 { font-size: 11pt; color: #2f6450; margin-bottom: 1.5mm; }
+  .modulo p { color: #4a5a52; font-size: 9.5pt; }
+
+  .aviso { background: #fbf3e3; border-radius: 3mm; padding: 4mm 5mm; color: #5a4a2a; font-size: 9.5pt; }
+
+  .rodape { margin-top: auto; background: #1f4535; color: #fff; padding: 9mm 16mm; display: grid; grid-template-columns: 1.4fr 1fr; gap: 8mm; align-items: center; }
+  .rodape h2 { color: #fff; }
+  .rodape p { color: #dcebe3; }
+  .parceiro { background: rgb(255 255 255 / 10%); border-radius: 3mm; padding: 5mm; }
+  .parceiro strong { font-size: 12.5pt; display: block; margin-bottom: 1mm; }
+</style>
+</head>
+<body>
+
+<section class="folha">
+  <div class="capa">
+    <div class="marca"><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g transform="translate(0 59.25)"><g fill="#3d7a5f"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/></g><path fill="#b07614" d="M470,236 C470,236 590,372 590,428 A120,110 0 0 1 350,428 C350,372 470,236 470,236 Z"/><path fill="#ffffff" fill-opacity="0.45" d="M408,430 A64,58 0 0 0 446,484 A72,66 0 0 1 396,428 C396,410 404,394 414,378 C410,396 406,414 408,430 Z"/></g></svg>Kobi Gota</div>
+    <h1>O diário do tratamento, no seu celular. Grátis.</h1>
+    <p>As doses de cada remédio na hora certa, a gota do óleo convertida em miligramas e como a pessoa está depois, para levar à consulta. Com senha, e os dados não saem do aparelho.</p>
+  </div>
+
+  <div class="corpo">
+    <div class="dores">
+      <div class="dor"><strong>"Quantas gotas tem o meu mL?"</strong><span>Cada conta-gotas pinga de um jeito. O app calibra o seu, e faz a conta de cada dose.</span></div>
+      <div class="dor"><strong>Três remédios, três horários</strong><span>O óleo e os outros, juntos, na ordem da hora que a receita diz.</span></div>
+      <div class="dor"><strong>"E como ele estava depois?"</strong><span>Um tempo depois da dose, o app pergunta. A resposta fica, com a hora.</span></div>
+      <div class="dor"><strong>Sem cadastro, sem nuvem</strong><span>Tudo cifrado no celular, trancado pela sua senha.</span></div>
+    </div>
+
+    <div class="duas">
+      <div>
+        <h2>O dia</h2>
+        <ul class="lista">
+          <li><strong>As doses do dia</strong>: Tomei, Outra quantidade ou Pulei, num toque</li>
+          <li><strong>A comida da hora</strong>: em jejum, leve ou com gordura</li>
+          <li><strong>Como está agora?</strong>: só dentro da janela depois da dose</li>
+          <li><strong>Efeitos, pressão e pulso</strong>: quantas vezes quiser, com a hora</li>
+          <li><strong>A nota para a consulta</strong>: o que não pode esquecer</li>
+        </ul>
+      </div>
+      <div>
+        <h2>O tratamento</h2>
+        <ul class="lista">
+          <li><strong>A receita</strong>: as doses por semana, como o médico escreveu</li>
+          <li><strong>O frasco</strong>: o que o rótulo traz, e quanto resta</li>
+          <li><strong>A gota calibrada</strong>: na seringa, na balança ou pelo frasco anterior</li>
+          <li><strong>O teto diário</strong>: o que a receita diz, com o aviso ao passar</li>
+          <li><strong>A linha do tempo</strong>: tudo, por dia, e o que ficou sem registro</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="faixa">
+      <div><strong>0</strong><span>reais, anúncios e cadastros</span></div>
+      <div><strong>1</strong><span>aparelho: o seu, com os dados cifrados</span></div>
+      <div><strong>+1</strong><span>pessoa acompanhada: quem você cuida também</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="folha">
+  <div class="corpo" style="padding-top: 14mm">
+    <div>
+      <h2>Feito para o dia a dia de quem se trata</h2>
+      <p style="color:#4a5a52">E de quem cuida: a mãe, o pai, o filho que acompanha o tratamento de alguém.</p>
+    </div>
+    <div class="modulos">
+      <div class="modulo"><h3>Linha de base</h3><p>Antes do óleo, três dias de notas dos sintomas: a régua para comparar depois.</p></div>
+      <div class="modulo"><h3>Como foi o dia</h3><p>Uma nota por sintoma, uma vez por dia, e a pergunta da semana.</p></div>
+      <div class="modulo"><h3>Mais de uma pessoa</h3><p>Cada uma com os remédios, os sintomas e as perguntas dela.</p></div>
+      <div class="modulo"><h3>O estoque</h3><p>Quanto resta no frasco e para quantos dias dá, com o aviso de pedir o próximo.</p></div>
+      <div class="modulo"><h3>Os contatos</h3><p>O médico e a associação a um toque: ligar ou WhatsApp.</p></div>
+      <div class="modulo"><h3>O relatório</h3><p>A evolução em gráfico e um PDF para a consulta: você manda a quem quiser.</p></div>
+    </div>
+
+    <div class="duas">
+      <div>
+        <h2>Os dados ficam com você</h2>
+        <ul class="lista">
+          <li><strong>Banco cifrado</strong>: no celular, trancado pela sua senha</li>
+          <li><strong>Sem internet</strong>: depois da primeira abertura</li>
+          <li><strong>Backup em arquivo</strong>: que leva tudo ao celular novo</li>
+          <li><strong>Discreto</strong>: o nome e o ícone são uma gota, e só</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Como começa</h2>
+        <ul class="lista">
+          <li><strong>Demonstração</strong>: quinze minutos, com dados de exemplo</li>
+          <li><strong>Instalação</strong>: na tela inicial, pelo navegador</li>
+          <li><strong>A receita e o frasco</strong>: cadastrados com você</li>
+          <li><strong>Pronto</strong>: o Tutorial ensina o resto</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="aviso"><strong>Um diário, e não um conselho médico.</strong> O Kobi Gota registra e faz a conta do rótulo. Ele não sugere dose, não diz se o tratamento funciona e não substitui a consulta. Diante de um efeito forte, procure o seu médico.</p>
+  </div>
+
+  <div class="rodape">
+    <div>
+      <h2>Veja no seu celular</h2>
+      <p>Uma demonstração de quinze minutos, pessoalmente ou por vídeo. Grátis, como o app.</p>
+    </div>
+    <div class="parceiro">
+      <strong>[PARCEIRO: nome da empresa]</strong>
+      <p>Apresentado por<br>[PARCEIRO: cidade]<br>WhatsApp [PARCEIRO: (DDD) número]</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

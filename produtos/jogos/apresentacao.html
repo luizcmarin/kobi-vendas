@@ -1,0 +1,596 @@
+<!doctype html>
+<!--
+  A apresentação do Kobi Jogos: 16:9, sem nada de fora, na casca da do Kobi Gota. Abra no navegador e
+  aperte F (tela cheia); as setas (ou o clique) passam os slides. Antes de apresentar, troque os campos
+  "PARCEIRO" do último slide (o Kobi Vendas troca sozinho).
+-->
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kobi Jogos — apresentação</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    @page {
+      size: 1280px 720px;
+      margin: 0;
+    }
+
+    html,
+    body {
+      margin: 0;
+      background: #1a0f0f;
+    }
+
+    body {
+      font: 24px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+      color: #2a1f1f;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .slide {
+      width: 1280px;
+      height: 720px;
+      background: #fff;
+      position: relative;
+      overflow: hidden;
+      padding: 64px 80px;
+      display: none;
+      flex-direction: column;
+    }
+
+    .slide.atual {
+      display: flex;
+    }
+
+    @media screen {
+      .slide {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(var(--escala, 1));
+      }
+    }
+
+    @media print {
+      .slide {
+        display: flex;
+        break-after: page;
+      }
+    }
+
+    h1,
+    h2,
+    h3 {
+      margin: 0;
+      line-height: 1.12;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 46px;
+      color: #5c1110;
+      letter-spacing: -0.01em;
+      margin-bottom: 18px;
+    }
+
+    .sub {
+      color: #5c4a49;
+      font-size: 26px;
+      max-width: 980px;
+      margin-bottom: 36px;
+    }
+
+    .rodape {
+      position: absolute;
+      left: 80px;
+      right: 80px;
+      bottom: 28px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 16px;
+      color: #8f7d7c;
+    }
+
+    .rodape span:first-child {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rodape svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .escura {
+      background: linear-gradient(150deg, #5c1110, #8f1a19 60%, #b3201f);
+      color: #fff;
+    }
+
+    .escura h1,
+    .escura h2 {
+      color: #fff;
+    }
+
+    .escura .sub,
+    .escura p {
+      color: #f7dedc;
+    }
+
+    .escura .rodape {
+      color: #e6b8b5;
+    }
+
+    .capa {
+      justify-content: center;
+    }
+
+    .capa .logo {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 56px;
+    }
+
+    .capa .logo svg {
+      width: 96px;
+      height: 96px;
+      background: #fff;
+      border-radius: 22px;
+      padding: 12px;
+    }
+
+    .capa h1 {
+      font-size: 68px;
+      letter-spacing: -0.02em;
+      max-width: 1050px;
+      margin-bottom: 28px;
+    }
+
+    .grade {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: repeat(var(--colunas, 2), 1fr);
+    }
+
+    .cartao {
+      background: #faf4f3;
+      border-radius: 18px;
+      padding: 28px 30px;
+    }
+
+    .cartao strong {
+      display: block;
+      font-size: 27px;
+      color: #2a1f1f;
+      margin-bottom: 6px;
+    }
+
+    .cartao span {
+      color: #5c4a49;
+      font-size: 21px;
+    }
+
+    .escura .cartao {
+      background: rgb(255 255 255 / 10%);
+    }
+
+    .escura .cartao strong {
+      color: #fff;
+    }
+
+    .escura .cartao span {
+      color: #f7dedc;
+    }
+
+    .dor {
+      border-left: 8px solid #b3201f;
+    }
+
+    .grande {
+      font-size: 40px;
+      font-weight: 700;
+      color: #5c1110;
+      max-width: 1080px;
+      line-height: 1.25;
+      margin-bottom: 40px;
+    }
+
+    .pilares {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .pilar {
+      border-top: 6px solid #b3201f;
+      padding-top: 18px;
+    }
+
+    .pilar strong {
+      font-size: 28px;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .pilar span {
+      color: #5c4a49;
+      font-size: 21px;
+    }
+
+    .mapa {
+      border: 1px solid #ead9d7;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 8px 30px rgb(16 32 64 / 10%);
+    }
+
+    .mapa table {
+      border-collapse: separate;
+      border-spacing: 5px;
+      width: 100%;
+      table-layout: fixed;
+      font-size: 19px;
+    }
+
+    .mapa th {
+      text-align: left;
+      font-weight: 500;
+      color: #5c4a49;
+      width: 26%;
+      white-space: nowrap;
+    }
+
+    .mapa td {
+      height: 34px;
+      border-radius: 6px;
+      background: #eef2f8;
+    }
+
+    .mapa td.c {
+      background: #2f8f5b;
+    }
+
+    .mapa td.h {
+      background: #b3201f;
+    }
+
+    .mapa td.b {
+      background: #8b95a5;
+    }
+
+    .mapa td.p {
+      background: repeating-linear-gradient(45deg, #e0a526, #e0a526 6px, #f2c86a 6px, #f2c86a 12px);
+    }
+
+    .legenda {
+      display: flex;
+      gap: 28px;
+      margin-top: 16px;
+      font-size: 18px;
+      color: #5c4a49;
+    }
+
+    .legenda span::before {
+      content: "";
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      margin-right: 8px;
+      vertical-align: -2px;
+      background: var(--cor);
+    }
+
+    .notas {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 28px;
+    }
+
+    .notas div {
+      font-size: 20px;
+      color: #5c4a49;
+    }
+
+    .notas strong {
+      color: #2a1f1f;
+      display: block;
+      font-size: 22px;
+    }
+
+    .papeis {
+      display: grid;
+      grid-template-columns: repeat(var(--colunas, 3), 1fr);
+      gap: 20px;
+    }
+
+    .papel {
+      border: 2px solid #ead9d7;
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+
+    .papel strong {
+      color: #8f1a19;
+      font-size: 26px;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .papel span {
+      color: #5c4a49;
+      font-size: 20px;
+    }
+
+    .destaque {
+      margin-top: 28px;
+      background: #fbf3e3;
+      border-radius: 14px;
+      padding: 18px 24px;
+      font-size: 22px;
+    }
+
+    table.comparacao {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 22px;
+    }
+
+    .comparacao th,
+    .comparacao td {
+      padding: 14px 20px;
+      text-align: left;
+      border-bottom: 1px solid #ead9d7;
+    }
+
+    .comparacao thead th {
+      background: #5c1110;
+      color: #fff;
+    }
+
+    .comparacao td:nth-child(2) {
+      color: #8f7d7c;
+    }
+
+    .comparacao td:last-child {
+      font-weight: 600;
+      color: #5c1110;
+    }
+
+    .passos {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      counter-reset: passo;
+    }
+
+    .passo {
+      counter-increment: passo;
+    }
+
+    .passo::before {
+      content: counter(passo);
+      display: grid;
+      place-items: center;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: #b3201f;
+      color: #fff;
+      font-weight: 700;
+      font-size: 26px;
+      margin-bottom: 16px;
+    }
+
+    .passo strong {
+      display: block;
+      font-size: 25px;
+      margin-bottom: 6px;
+    }
+
+    .passo span {
+      color: #5c4a49;
+      font-size: 20px;
+    }
+
+    .lado {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      margin-top: 36px;
+    }
+
+    .lado h3 {
+      font-size: 26px;
+      color: #8f1a19;
+      margin-bottom: 10px;
+    }
+
+    .lado ul {
+      margin: 0;
+      padding-left: 26px;
+      color: #5c4a49;
+      font-size: 21px;
+    }
+
+    .contato {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 48px;
+      align-items: center;
+      flex: 1;
+    }
+
+    .contato h1 {
+      font-size: 58px;
+      margin-bottom: 20px;
+    }
+
+    .parceiro {
+      background: rgb(255 255 255 / 12%);
+      border-radius: 22px;
+      padding: 36px;
+      font-size: 24px;
+    }
+
+    .parceiro strong {
+      display: block;
+      font-size: 30px;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .dica {
+      position: fixed;
+      right: 16px;
+      bottom: 12px;
+      color: #8f7d7c;
+      font-size: 13px;
+    }
+
+    @media print {
+      .dica {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="slide escura capa atual">
+    <div class="logo"><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</div>
+    <h1>Dezesseis jogos no celular. Nenhum anúncio.</h1>
+    <p class="sub">Raciocínio, cartas e reflexo numa estante só. Grátis, sem cadastro, e funciona sem internet.</p>
+    <div class="rodape"><span><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</span><span>1 / 7</span></div>
+  </section>
+  <section class="slide">
+    <h2>O que cansa nos jogos de celular</h2>
+    <div class="grade" style="--colunas:2">
+      <div class="cartao dor"><strong>O anúncio no meio</strong><span>Trinta segundos de vídeo entre uma partida e outra.</span></div>
+      <div class="cartao dor"><strong>A compra disfarçada</strong><span>Moedas, vidas e "só hoje", às vezes na mão de uma criança.</span></div>
+      <div class="cartao dor"><strong>O cadastro</strong><span>E-mail, contatos e localização para jogar paciência.</span></div>
+      <div class="cartao dor"><strong>Sem sinal, sem jogo</strong><span>Na estrada e na sala de espera, ele não abre.</span></div>
+    </div>
+    <div class="rodape"><span><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</span><span>2 / 7</span></div>
+  </section>
+  <section class="slide">
+    <h2>Para pensar</h2>
+    <p class="sub">Sem pressa, e a partida espera.</p>
+    <div class="grade" style="--colunas:3">
+      <div class="cartao"><strong>Sudoku</strong><span>Três níveis, anotações e dica. Uma solução só em cada jogo.</span></div>
+      <div class="cartao"><strong>Campo Minado</strong><span>Três tamanhos. O primeiro toque abre uma clareira, e toda mesa sai pela lógica.</span></div>
+      <div class="cartao"><strong>Pomar</strong><span>Junte as frutas iguais no caixote, da jabuticaba à melancia.</span></div>
+      <div class="cartao"><strong>Caça-palavras</strong><span>Doze temas, da cozinha ao céu, em três tamanhos de grade.</span></div>
+      <div class="cartao"><strong>Tintas</strong><span>Despeje de um frasco no outro até cada cor ficar no seu.</span></div>
+      <div class="cartao"><strong>Empurra-caixa</strong><span>Ajude o castor a pôr cada caixa no lugar, só empurrando.</span></div>
+      <div class="cartao"><strong>Feira</strong><span>Junte três iguais na banca e atenda o pedido da freguesa.</span></div>
+      <div class="cartao"><strong>Paciência</strong><span>O baralho clássico, e toda mesa tem solução.</span></div>
+      <div class="cartao"><strong>Kobijong</strong><span>O Mahjong paciência da casa: três tabuleiros, sempre com solução.</span></div>
+      <div class="cartao"><strong>Memória</strong><span>De 12 a 24 cartas. O recorde é de quem vira menos.</span></div>
+    </div>
+    <div class="rodape"><span><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</span><span>3 / 7</span></div>
+  </section>
+  <section class="slide">
+    <h2>Para se divertir</h2>
+    <p class="sub">Dois em volta da mesa, quatro para o reflexo.</p>
+    <div class="grade" style="--colunas:2">
+      <div class="cartao"><strong>Damas</strong><span>Contra o aparelho, em três níveis, ou entre duas pessoas.</span></div>
+      <div class="cartao"><strong>Bicharada</strong><span>Encaixe as cartas pelos bichos iguais, sozinho ou em até quatro.</span></div>
+      <div class="cartao"><strong>Cobrinha</strong><span>Três ritmos. Ela aperta o passo a cada comida.</span></div>
+      <div class="cartao"><strong>Toupeiras</strong><span>Um minuto, nove tocas, e a bomba que ninguém quer acertar.</span></div>
+      <div class="cartao"><strong>Quebra-blocos</strong><span>Seis desenhos de fase, três vidas e os prêmios que caem.</span></div>
+      <div class="cartao"><strong>Fliperama</strong><span>Uma mesa de circo, com palhaços que rebatem e a cartola que guarda a festa.</span></div>
+    </div>
+    <div class="rodape"><span><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</span><span>4 / 7</span></div>
+  </section>
+  <section class="slide escura">
+    <h2>Nada sai do aparelho</h2>
+    <p class="sub">O que se joga, e quanto, não é da conta de ninguém.</p>
+    <div class="grade" style="--colunas:2">
+      <div class="cartao"><strong>Sem conta</strong><span>Não há cadastro nem senha.</span></div>
+      <div class="cartao"><strong>Sem medição</strong><span>O app não conta a ninguém o que você joga.</span></div>
+      <div class="cartao"><strong>Sem internet</strong><span>Só a primeira abertura e as versões novas precisam dela.</span></div>
+      <div class="cartao"><strong>Sem compra</strong><span>Nenhuma fase, vida ou moeda à venda.</span></div>
+    </div>
+    <div class="rodape"><span><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</span><span>5 / 7</span></div>
+  </section>
+  <section class="slide">
+    <h2>Como instalar</h2>
+    <div class="passos">
+      <div class="passo"><strong>O endereço</strong><span>Abra no navegador do celular.</span></div>
+      <div class="passo"><strong>No Android</strong><span>Toque em Instalar.</span></div>
+      <div class="passo"><strong>No iPhone</strong><span>Compartilhar › Adicionar à Tela de Início.</span></div>
+      <div class="passo"><strong>Pronto</strong><span>Os dezesseis jogos abrem, até sem sinal.</span></div>
+    </div>
+    <div class="lado">
+      <div>
+        <h3>Você precisa de</h3>
+        <ul>
+          <li>Um Android, um iPhone (iOS 16.2 ou mais novo) ou um computador</li>
+          <li>Internet só na primeira abertura</li>
+        </ul>
+      </div>
+      <div>
+        <h3>O Kobi Jogos não faz</h3>
+        <ul>
+          <li>Jogar pela internet com outra pessoa</li>
+          <li>Levar os recordes para outro celular</li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape"><span><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</span><span>6 / 7</span></div>
+  </section>
+  <section class="slide escura">
+    <div class="contato">
+      <div>
+        <h1>Uma partida agora?</h1>
+        <p style="font-size:26px">Instala em um minuto. Grátis, e continua grátis.</p>
+      </div>
+      <div class="parceiro"><strong>[PARCEIRO: nome da empresa]</strong>Apresentado por<br>[PARCEIRO: cidade]<br>WhatsApp [PARCEIRO: (DDD) número]</div>
+    </div>
+    <div class="rodape"><span><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</span><span>7 / 7</span></div>
+  </section>
+  <div class="dica">← → passam os slides · F tela cheia</div>
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    let atual = Math.max(0, Math.min(slides.length - 1, Number(location.hash.slice(1)) - 1 || 0));
+    function mostrar(i) {
+      atual = Math.max(0, Math.min(slides.length - 1, i));
+      slides.forEach((s, n) => {
+        s.classList.toggle('atual', n === atual);
+      });
+      history.replaceState(null, '', `#${atual + 1}`);
+    }
+    function ajustar() {
+      const escala = Math.min(innerWidth / 1280, innerHeight / 720);
+      document.documentElement.style.setProperty('--escala', escala);
+    }
+    addEventListener('keydown', (e) => {
+      if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) mostrar(atual + 1);
+      else if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) mostrar(atual - 1);
+      else if (e.key === 'Home') mostrar(0);
+      else if (e.key === 'End') mostrar(slides.length - 1);
+      else if (e.key === 'f') document.documentElement.requestFullscreen?.();
+    });
+    addEventListener('click', (e) => mostrar(atual + (e.clientX > innerWidth / 3 ? 1 : -1)));
+    addEventListener('resize', ajustar);
+    ajustar();
+    mostrar(atual);
+  </script>
+</body>
+
+</html>

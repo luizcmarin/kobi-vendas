@@ -1,0 +1,164 @@
+<!doctype html>
+<!--
+  O folder do Kobi Jogos: uma folha A4, frente e verso, na casca do folder do Kobi Gota. O Kobi Vendas faz o
+  folder.pdf deste arquivo, sem o quadro do parceiro. Antes de imprimir à mão (Chrome, A4 sem margens, com os
+  gráficos de fundo), troque os campos "PARCEIRO" do verso.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Kobi Jogos — folder</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #eee9e8; }
+  body { font: 10.5pt/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; color: #2a1f1f; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .folha { width: 210mm; height: 297mm; margin: 10mm auto; background: #fff; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+  @media print { html, body { background: #fff; } .folha { margin: 0; break-after: page; } }
+  h1, h2, h3 { margin: 0; line-height: 1.15; }
+  p { margin: 0; }
+
+  .capa { background: linear-gradient(160deg, #5c1110, #8f1a19 60%, #b3201f); color: #fff; padding: 18mm 16mm 14mm; }
+  .marca { display: flex; align-items: center; gap: 4mm; font-size: 15pt; font-weight: 700; }
+  .marca svg { width: 13mm; height: 13mm; background: #fff; border-radius: 3mm; padding: 1.5mm; }
+  .capa h1 { font-size: 27pt; letter-spacing: -0.02em; margin: 12mm 0 5mm; max-width: 150mm; }
+  .capa p { font-size: 12.5pt; color: #f7dedc; max-width: 160mm; }
+
+  .corpo { padding: 10mm 16mm; flex: 1; display: flex; flex-direction: column; gap: 7mm; }
+  .dores { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 8mm; }
+  .dor { border-left: 1.2mm solid #b07614; padding-left: 4mm; }
+  .dor strong { display: block; font-size: 11pt; }
+  .dor span { color: #5c4a49; }
+
+  h2 { font-size: 15pt; color: #5c1110; margin-bottom: 3mm; }
+  .lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 2.2mm; }
+  .lista li { padding-left: 6mm; position: relative; color: #5c4a49; }
+  .lista li strong { color: #2a1f1f; }
+  .lista li::before { content: ""; position: absolute; left: 0; top: 1.3mm; width: 3.2mm; height: 3.2mm; border-radius: 50%; background: #b3201f; }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+
+  .faixa { background: #faf4f3; border-radius: 4mm; padding: 6mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; text-align: center; }
+  .faixa strong { display: block; font-size: 17pt; color: #b3201f; }
+  .faixa span { color: #5c4a49; font-size: 9.5pt; }
+
+  .modulos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .modulo { border: 0.3mm solid #ead9d7; border-radius: 3mm; padding: 4mm; }
+  .modulo h3 { font-size: 11pt; color: #8f1a19; margin-bottom: 1.5mm; }
+  .modulo p { color: #5c4a49; font-size: 9.5pt; }
+
+  .aviso { background: #fbf3e3; border-radius: 3mm; padding: 4mm 5mm; color: #5a4a2a; font-size: 9.5pt; }
+
+  .rodape { margin-top: auto; background: #5c1110; color: #fff; padding: 9mm 16mm; display: grid; grid-template-columns: 1.4fr 1fr; gap: 8mm; align-items: center; }
+  .rodape h2 { color: #fff; }
+  .rodape p { color: #f7dedc; }
+  .parceiro { background: rgb(255 255 255 / 10%); border-radius: 3mm; padding: 5mm; }
+  .parceiro strong { font-size: 12.5pt; display: block; margin-bottom: 1mm; }
+</style>
+</head>
+<body>
+
+<section class="folha">
+  <div class="capa">
+    <div class="marca"><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</div>
+    <h1>Dezesseis jogos no celular. Nenhum anúncio.</h1>
+    <p>Raciocínio, cartas e reflexo numa estante só. Grátis, sem cadastro, e funciona sem internet.</p>
+  </div>
+
+  <div class="corpo">
+    <div class="dores">
+      <div class="dor"><strong>Sem vídeo entre as partidas</strong><span>Não há anúncio nenhum, nem para tirar pagando.</span></div>
+      <div class="dor"><strong>Sem compra escondida</strong><span>Nada de moeda, vida ou fase à venda.</span></div>
+      <div class="dor"><strong>Sem cadastro</strong><span>Não pede e-mail, contato nem localização.</span></div>
+      <div class="dor"><strong>Sem sinal, e com jogo</strong><span>Depois da primeira abertura, tudo abre sem internet.</span></div>
+    </div>
+
+    <div class="duas">
+      <div>
+        <h2>Para pensar</h2>
+        <ul class="lista">
+          <li><strong>Sudoku</strong>: três níveis, anotações, dica e uma solução só</li>
+          <li><strong>Campo Minado</strong>: três tamanhos, e toda mesa sai pela lógica</li>
+          <li><strong>Pomar</strong>: junte as frutas iguais, da jabuticaba à melancia</li>
+          <li><strong>Caça-palavras</strong>: doze temas, em três tamanhos de grade</li>
+          <li><strong>Tintas</strong>: separe as cores, uma em cada frasco</li>
+          <li><strong>Empurra-caixa</strong>: cada caixa no lugar, só empurrando</li>
+          <li><strong>Feira</strong>: junte três iguais e atenda o pedido</li>
+          <li><strong>Paciência</strong>: o baralho clássico, sempre com solução</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Para se divertir</h2>
+        <ul class="lista">
+          <li><strong>Damas</strong>: contra o aparelho, em três níveis, ou a dois</li>
+          <li><strong>Bicharada</strong>: encaixe os bichos iguais, sozinho ou em até quatro</li>
+          <li><strong>Kobijong</strong>: o Mahjong paciência, sempre com solução</li>
+          <li><strong>Memória</strong>: de 12 a 24 cartas, no menor número de jogadas</li>
+          <li><strong>Cobrinha</strong>: três ritmos, e ela aperta o passo</li>
+          <li><strong>Toupeiras</strong>: um minuto, nove tocas e uma bomba</li>
+          <li><strong>Quebra-blocos</strong>: seis desenhos de fase e os prêmios que caem</li>
+          <li><strong>Fliperama</strong>: duas palhetas, uma bola e um circo</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="faixa">
+      <div><strong>16</strong><span>jogos, todos abertos</span></div>
+      <div><strong>0</strong><span>reais, anúncios e cadastros</span></div>
+      <div><strong>1 a 4</strong><span>pessoas na mesa da Bicharada</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="folha">
+  <div class="corpo" style="padding-top: 14mm">
+    <div>
+      <h2>Para dez minutos, ou para a tarde inteira</h2>
+      <p style="color:#5c4a49">Na sala de espera, na viagem, em casa com a família.</p>
+    </div>
+    <div class="modulos">
+      <div class="modulo"><h3>A partida espera</h3><p>Os jogos de mesa e de raciocínio continuam de onde você parou.</p></div>
+      <div class="modulo"><h3>Dica e desfazer</h3><p>No Sudoku, no Kobijong e na Bicharada, quando a mesa empaca.</p></div>
+      <div class="modulo"><h3>Os recordes</h3><p>O melhor tempo ou o maior placar de cada jogo, no aparelho.</p></div>
+      <div class="modulo"><h3>Sem som</h3><p>Dá para jogar ao lado de quem dorme.</p></div>
+      <div class="modulo"><h3>Letra e contraste</h3><p>Texto maior, botões maiores e menos movimento, nos Ajustes.</p></div>
+      <div class="modulo"><h3>Claro e escuro</h3><p>O tema que os seus olhos preferirem.</p></div>
+    </div>
+
+    <div class="duas">
+      <div>
+        <h2>Nada sai do aparelho</h2>
+        <ul class="lista">
+          <li><strong>Sem conta</strong>: não há cadastro nem senha</li>
+          <li><strong>Sem medição</strong>: ninguém sabe o que você joga</li>
+          <li><strong>Sem internet</strong>: depois da primeira abertura</li>
+          <li><strong>Apagar é com você</strong>: as partidas e os recordes, num toque</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Como instalar</h2>
+        <ul class="lista">
+          <li><strong>Abra o endereço</strong>: no navegador do celular</li>
+          <li><strong>No Android</strong>: toque em Instalar</li>
+          <li><strong>No iPhone</strong>: Compartilhar › Adicionar à Tela de Início</li>
+          <li><strong>Pronto</strong>: os dezesseis jogos estão lá</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="aviso"><strong>O que é preciso.</strong> Um Android com o Chrome, um iPhone com o iOS 16.2 ou mais novo, ou um computador. Internet só na primeira abertura e para receber uma versão nova.</p>
+  </div>
+
+  <div class="rodape">
+    <div>
+      <h2>Instale em um minuto</h2>
+      <p>Peça o endereço e ponha na tela inicial. Grátis, e continua grátis.</p>
+    </div>
+    <div class="parceiro">
+      <strong>[PARCEIRO: nome da empresa]</strong>
+      <p>Apresentado por<br>[PARCEIRO: cidade]<br>WhatsApp [PARCEIRO: (DDD) número]</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

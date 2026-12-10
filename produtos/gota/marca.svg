@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A marca do Kobi Gota (apps/gota/PLANO.md, §0): o mesmo K das marcas do Kobi Go
+     (apps/kobigo/marca/) e do Corretor, numa caixa quadrada para servir de ícone. A haste de cima e a diagonal são as dos
+     irmãos; no lugar da perna de baixo, a gota de óleo, no âmbar do óleo (#b07614). O K é da sálvia do sabor (#3d7a5f). Nada no
+     desenho diz do que o app trata (§9): é a gota, e só. Os PNG saem daqui (`bun run icones:gota`). -->
+<svg id="parada" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656.5 656.5" width="656" height="656" role="img">
+  <title>Kobi Gota</title>
+  <g transform="translate(0 59.25)">
+    <g fill="#3d7a5f">
+      <path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z" />
+      <path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z" />
+    </g>
+    <!-- A gota: a ponta para cima, o bojo apoiado na linha de baixo do K. -->
+    <path fill="#b07614" d="M470,236 C470,236 590,372 590,428 A120,110 0 0 1 350,428 C350,372 470,236 470,236 Z" />
+    <!-- O brilho, para a gota ler como líquido e não como pingo de tinta. -->
+    <path fill="#ffffff" fill-opacity="0.45" d="M408,430 A64,58 0 0 0 446,484 A72,66 0 0 1 396,428 C396,410 404,394 414,378 C410,396 406,414 408,430 Z" />
+  </g>
+</svg>
