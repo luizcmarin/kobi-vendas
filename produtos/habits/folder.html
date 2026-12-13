@@ -1,0 +1,158 @@
+<!doctype html>
+<!--
+  O folder do Kobi Habits: uma folha A4, frente e verso, na casca do folder do Gota. O folder.pdf
+  sai deste arquivo (Chrome, imprimir em A4 sem margens, com os gráficos de fundo); o Kobi Vendas o
+  imprime sozinho, sem o quadro do parceiro. Antes de imprimir à mão, troque os campos "PARCEIRO" do verso.
+  O app anima, e não cobra: nenhuma frase daqui chama o dia em branco de falha.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Kobi Habits — folder</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: #eee9ef; }
+  body { font: 10.5pt/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; color: #261329; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .folha { width: 210mm; height: 297mm; margin: 10mm auto; background: #fff; position: relative; overflow: hidden; display: flex; flex-direction: column; }
+  @media print { html, body { background: #fff; } .folha { margin: 0; break-after: page; } }
+  h1, h2, h3 { margin: 0; line-height: 1.15; }
+  p { margin: 0; }
+
+  .capa { background: linear-gradient(160deg, #5b1166, #86198f 55%, #c026d3); color: #fff; padding: 18mm 16mm 14mm; }
+  .marca { display: flex; align-items: center; gap: 4mm; font-size: 15pt; font-weight: 700; }
+  .marca svg { width: 13mm; height: 13mm; background: #fff; border-radius: 3mm; padding: 1.5mm; }
+  .capa h1 { font-size: 27pt; letter-spacing: -0.02em; margin: 12mm 0 5mm; max-width: 150mm; }
+  .capa p { font-size: 12.5pt; color: #f6e6f8; max-width: 160mm; }
+
+  .corpo { padding: 10mm 16mm; flex: 1; display: flex; flex-direction: column; gap: 7mm; }
+  .dores { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm 8mm; }
+  .dor { border-left: 1.2mm solid #5650e8; padding-left: 4mm; }
+  .dor strong { display: block; font-size: 11pt; }
+  .dor span { color: #5c4b5f; }
+
+  h2 { font-size: 15pt; color: #5b1166; margin-bottom: 3mm; }
+  .lista { list-style: none; padding: 0; margin: 0; display: grid; gap: 2.2mm; }
+  .lista li { padding-left: 6mm; position: relative; color: #5c4b5f; }
+  .lista li strong { color: #261329; }
+  .lista li::before { content: ""; position: absolute; left: 0; top: 1.3mm; width: 3.2mm; height: 3.2mm; border-radius: 50%; background: #c026d3; }
+  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; }
+
+  .faixa { background: #f8f3f9; border-radius: 4mm; padding: 6mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; text-align: center; }
+  .faixa strong { display: block; font-size: 17pt; color: #a21caf; }
+  .faixa span { color: #5c4b5f; font-size: 9.5pt; }
+
+  .modulos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .modulo { border: 0.3mm solid #e6d0e9; border-radius: 3mm; padding: 4mm; }
+  .modulo h3 { font-size: 11pt; color: #86198f; margin-bottom: 1.5mm; }
+  .modulo p { color: #5c4b5f; font-size: 9.5pt; }
+
+  .aviso { background: #eeedfd; border-radius: 3mm; padding: 4mm 5mm; color: #2e2a6b; font-size: 9.5pt; }
+
+  .rodape { margin-top: auto; background: #5b1166; color: #fff; padding: 9mm 16mm; display: grid; grid-template-columns: 1.4fr 1fr; gap: 8mm; align-items: center; }
+  .rodape h2 { color: #fff; }
+  .rodape p { color: #f6e6f8; }
+  .parceiro { background: rgb(255 255 255 / 10%); border-radius: 3mm; padding: 5mm; }
+  .parceiro strong { font-size: 12.5pt; display: block; margin-bottom: 1mm; }
+</style>
+</head>
+<body>
+
+<section class="folha">
+  <div class="capa">
+    <div class="marca"><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g transform="translate(0 59.25)"><g fill="#c026d3"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/></g><path fill="none" stroke="#5650e8" stroke-width="64" stroke-linecap="round" stroke-linejoin="round" d="M330,410 L420,500 L600,300"/></g></svg>Kobi Habits</div>
+    <h1>O caderno dos seus hábitos, no celular. Grátis.</h1>
+    <p>Um toque marca o dia, a sequência cresce, o diário guarda o caminho e as conquistas comemoram os marcos. Com senha, e os dados não saem do aparelho.</p>
+  </div>
+
+  <div class="corpo">
+    <div class="dores">
+      <div class="dor"><strong>"Anotar dá trabalho"</strong><span>Um toque no cartão, e o dia está marcado.</span></div>
+      <div class="dor"><strong>Oito copos por dia</strong><span>No hábito de várias vezes, cada toque soma uma, e o anel mostra quanto falta.</span></div>
+      <div class="dor"><strong>"Esqueci de marcar ontem"</strong><span>O botão Ontem resolve, e a sequência de ontem ainda vale hoje.</span></div>
+      <div class="dor"><strong>Sem cadastro, sem nuvem</strong><span>Tudo cifrado no celular, trancado pela sua senha.</span></div>
+    </div>
+
+    <div class="duas">
+      <div>
+        <h2>O dia</h2>
+        <ul class="lista">
+          <li><strong>Hoje</strong>: os seus hábitos, num toque</li>
+          <li><strong>O anel do dia</strong>: quanto já foi, e quanto falta</li>
+          <li><strong>O calendário do cartão</strong>: as últimas semanas</li>
+          <li><strong>O botão Ontem</strong>: o dia esquecido ainda conta</li>
+          <li><strong>A nota do diário</strong>: o que o dia ensinou</li>
+        </ul>
+      </div>
+      <div>
+        <h2>O caminho</h2>
+        <ul class="lista">
+          <li><strong>A sequência</strong>: os dias seguidos de cada hábito</li>
+          <li><strong>A melhor sequência</strong>: o recorde, guardado</li>
+          <li><strong>Os meses e o ano</strong>: o caminho inteiro num olhar</li>
+          <li><strong>As conquistas</strong>: dezoito, algumas secretas</li>
+          <li><strong>O arquivo</strong>: o hábito pausado, sem perder nada</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="faixa">
+      <div><strong>0</strong><span>reais, anúncios e cadastros</span></div>
+      <div><strong>1</strong><span>toque para marcar o dia</span></div>
+      <div><strong>18</strong><span>conquistas, e nenhuma se perde</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="folha">
+  <div class="corpo" style="padding-top: 14mm">
+    <div>
+      <h2>Feito para o costume de todo dia</h2>
+      <p style="color:#5c4b5f">Beber água, caminhar, ler, dormir cedo, alongar: o que você quiser manter.</p>
+    </div>
+    <div class="modulos">
+      <div class="modulo"><h3>A sua cara</h3><p>Doze cores e trinta desenhos, para achar cada hábito de longe.</p></div>
+      <div class="modulo"><h3>Várias vezes por dia</h3><p>De uma a noventa e nove: cada toque soma uma.</p></div>
+      <div class="modulo"><h3>A meta guardada</h3><p>Mudou as vezes do hábito? O passado fica como era.</p></div>
+      <div class="modulo"><h3>A estatística</h3><p>Os dias por mês, o ano inteiro e as sequências de cada hábito.</p></div>
+      <div class="modulo"><h3>O diário</h3><p>Uma nota por dia em cada hábito, com a sequência daquele momento.</p></div>
+      <div class="modulo"><h3>Os ajustes</h3><p>O calendário do cartão como você prefere, e a acessibilidade.</p></div>
+    </div>
+
+    <div class="duas">
+      <div>
+        <h2>Os dados ficam com você</h2>
+        <ul class="lista">
+          <li><strong>Banco cifrado</strong>: no celular, trancado pela sua senha</li>
+          <li><strong>Sem internet</strong>: depois da primeira abertura</li>
+          <li><strong>Backup em arquivo</strong>: que leva tudo ao celular novo</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Como começa</h2>
+        <ul class="lista">
+          <li><strong>Demonstração</strong>: dez minutos, com dados de exemplo</li>
+          <li><strong>Instalação</strong>: na tela inicial, pelo navegador</li>
+          <li><strong>Dois ou três hábitos</strong>: criados com você</li>
+          <li><strong>Pronto</strong>: o Tutorial ensina o resto</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="aviso"><strong>Ele anima, e não cobra.</strong> O dia em branco não é falha, a sequência que acabou não é fracasso, e nenhuma conquista se perde. O Kobi Habits não manda notificação: é você que abre, quando quiser.</p>
+  </div>
+
+  <div class="rodape">
+    <div>
+      <h2>Veja no seu celular</h2>
+      <p>Uma demonstração de dez minutos, pessoalmente ou por vídeo. Grátis, como o app.</p>
+    </div>
+    <div class="parceiro">
+      <strong>[PARCEIRO: nome da empresa]</strong>
+      <p>Apresentado por<br>[PARCEIRO: cidade]<br>WhatsApp [PARCEIRO: (DDD) número]</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
