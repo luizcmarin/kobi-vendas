@@ -182,6 +182,22 @@
       font-size: 21px;
     }
 
+    /* A estante: muitos jogos num slide só. */
+    .densa {
+      gap: 16px;
+    }
+    .densa .cartao {
+      padding: 14px 18px;
+    }
+    .densa .cartao strong {
+      font-size: 22px;
+      margin-bottom: 2px;
+    }
+    .densa .cartao span {
+      display: block;
+      font-size: 17px;
+      line-height: 1.35;
+    }
     .escura .cartao {
       background: rgb(255 255 255 / 10%);
     }
@@ -473,7 +489,7 @@
 
   <section class="slide escura capa atual">
     <div class="logo"><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</div>
-    <h1>Dezesseis jogos no celular. Nenhum anúncio.</h1>
+    <h1>Vinte jogos no celular. Nenhum anúncio.</h1>
     <p class="sub">Raciocínio, cartas e reflexo numa estante só. Grátis, sem cadastro, e funciona sem internet.</p>
     <div class="rodape"><span><svg viewBox="0 0 656.5 656.5" aria-hidden="true"><g fill="#b3201f" transform="translate(0 59.25)"><path d="M0,0 H148.5 l6.62,3.14 c19.71,9.34 26.71,25.87 22.8,53.93 c-2.5,17.95 -12.08,41.18 -23.06,55.93 c-2.87,3.85 -38.88,40.75 -80.03,82 L0,270.5 Z"/><path d="M30.75,537 c-13.44,-3.4 -24.18,-13.42 -28.68,-26.78 C0.05,504.22 0,502.32 0,422.8 V341.5 L341.5,0 H594.5 L328,266.4 C67.78,526.5 61.36,532.84 55.5,535 c-6.75,2.48 -18.94,3.46 -24.75,2 Z"/><g transform="rotate(12 486 402)"><rect x="354" y="270" width="264" height="264" rx="52"/><g fill="#ffffff"><circle cx="414" cy="330" r="27"/><circle cx="558" cy="330" r="27"/><circle cx="486" cy="402" r="27"/><circle cx="414" cy="474" r="27"/><circle cx="558" cy="474" r="27"/></g></g></g></svg>Kobi Jogos</span><span>1 / 7</span></div>
   </section>
@@ -490,10 +506,12 @@
   <section class="slide">
     <h2>Para pensar</h2>
     <p class="sub">Sem pressa, e a partida espera.</p>
-    <div class="grade" style="--colunas:3">
+    <div class="grade densa" style="--colunas:4">
       <div class="cartao"><strong>Sudoku</strong><span>Três níveis, anotações e dica. Uma solução só em cada jogo.</span></div>
+      <div class="cartao"><strong>Ladrilhos</strong><span>Encaixe as peças na parede e feche fileiras inteiras.</span></div>
       <div class="cartao"><strong>Campo Minado</strong><span>Três tamanhos. O primeiro toque abre uma clareira, e toda mesa sai pela lógica.</span></div>
       <div class="cartao"><strong>Frutas</strong><span>Junte as frutas iguais no caixote, da jabuticaba à melancia.</span></div>
+      <div class="cartao"><strong>Barquinhos</strong><span>Abra caminho na marina lotada para o barco amarelo sair.</span></div>
       <div class="cartao"><strong>Caça-palavras</strong><span>Doze temas, da cozinha ao céu, em três tamanhos de grade.</span></div>
       <div class="cartao"><strong>Tintas</strong><span>Despeje de um frasco no outro até cada cor ficar no seu.</span></div>
       <div class="cartao"><strong>Empurra-caixa</strong><span>Ajude o castor a pôr cada caixa no lugar, só empurrando.</span></div>
@@ -506,11 +524,13 @@
   </section>
   <section class="slide">
     <h2>Para se divertir</h2>
-    <p class="sub">Dois em volta da mesa, quatro para o reflexo.</p>
-    <div class="grade" style="--colunas:2">
+    <p class="sub">Três em volta da mesa, cinco para o reflexo.</p>
+    <div class="grade densa" style="--colunas:4">
+      <div class="cartao"><strong>Dominó</strong><span>Contra o Gato, ou em dupla com o Cachorro, até 6 pontos.</span></div>
       <div class="cartao"><strong>Damas</strong><span>Contra o aparelho, em três níveis, ou entre duas pessoas.</span></div>
       <div class="cartao"><strong>Bicharada</strong><span>Encaixe as cartas pelos bichos iguais, sozinho ou em até quatro.</span></div>
       <div class="cartao"><strong>Cobrinha</strong><span>Três ritmos. Ela aperta o passo a cada comida.</span></div>
+      <div class="cartao"><strong>Bolhas</strong><span>Mire, sopre e estoure três iguais até limpar o teto.</span></div>
       <div class="cartao"><strong>Toupeiras</strong><span>Um minuto, nove tocas, e a bomba que ninguém quer acertar.</span></div>
       <div class="cartao"><strong>Quebra-blocos</strong><span>Seis desenhos de fase, três vidas e os prêmios que caem.</span></div>
       <div class="cartao"><strong>Fliperama</strong><span>Uma mesa de circo, com palhaços que rebatem e a cartola que guarda a festa.</span></div>
@@ -534,7 +554,7 @@
       <div class="passo"><strong>O endereço</strong><span>Abra no navegador do celular.</span></div>
       <div class="passo"><strong>No Android</strong><span>Toque em Instalar.</span></div>
       <div class="passo"><strong>No iPhone</strong><span>Compartilhar › Adicionar à Tela de Início.</span></div>
-      <div class="passo"><strong>Pronto</strong><span>Os dezesseis jogos abrem, até sem sinal.</span></div>
+      <div class="passo"><strong>Pronto</strong><span>Os vinte jogos abrem, até sem sinal.</span></div>
     </div>
     <div class="lado">
       <div>
